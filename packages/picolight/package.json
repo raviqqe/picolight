@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@raviqqe/tsconfig": "^3.0.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "es-toolkit": "^1.53.2",
     "jsdom": "^31.0.1",
