@@ -42,7 +42,7 @@
     "tm-themes": "^1.12.12",
     "tsdown": "^0.23.8",
     "typescript": "^7.0.2",
-    "valibot": "^1.5.0",
+    "valibot": "^1.6.0",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
   }
