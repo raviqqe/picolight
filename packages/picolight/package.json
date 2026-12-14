@@ -34,7 +34,7 @@
     "@raviqqe/tsconfig": "^3.0.5",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
-    "es-toolkit": "^1.53.2",
+    "es-toolkit": "^1.54.0",
     "jsdom": "^31.0.1",
     "knip": "^6.53.0",
     "oniguruma-to-es": "^4.3.6",
