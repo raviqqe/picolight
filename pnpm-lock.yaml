@@ -232,8 +232,8 @@ importers:
         specifier: ^4.3.6
         version: 4.3.6
       tm-grammars:
-        specifier: ^1.34.4
-        version: 1.34.4
+        specifier: ^1.34.5
+        version: 1.34.5
       tm-themes:
         specifier: ^1.12.13
         version: 1.12.13
@@ -2273,8 +2273,8 @@ packages:
     resolution: {integrity: sha512-3kZ8wQQ/k5DrChD4X4FVvr2D7E5uoRgAqkPyLpSCGUvqOvqu+JEdr3mwMUaVWb+vMHZaKhF5fp2PBigKsui7hA==}
     hasBin: true
 
-  tm-grammars@1.34.4:
-    resolution: {integrity: sha512-tAf59cV2vWMgOyHQxev5sio2SsqUFLnEgdNLtqrhh5aoTvi4d6TcCiFDuk++pjhjL6YT9qyZad5bBdcgTroHqg==}
+  tm-grammars@1.34.5:
+    resolution: {integrity: sha512-VUX77ri6BKaIJABwBbwPOnas7gU3HG2eNddHVt0BmZzIN2BLJ3Q47s9BqqK05qYQMfpztY1pv7N4U7aWL00OQg==}
 
   tm-themes@1.12.13:
     resolution: {integrity: sha512-2kWUixAWaCLgih/SMRn1o5MnZ74NtnZsiPHAONK286G0AxEiGMTHA9T3nJ9dU4IVRQz2Bd7AYvifF7O2gGXxQw==}
@@ -4355,7 +4355,7 @@ snapshots:
     dependencies:
       tldts-core: 7.4.9
 
-  tm-grammars@1.34.4: {}
+  tm-grammars@1.34.5: {}
 
   tm-themes@1.12.13: {}
 
