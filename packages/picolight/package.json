@@ -38,7 +38,7 @@
     "jsdom": "^31.3.0",
     "knip": "^6.58.0",
     "oniguruma-to-es": "^4.3.6",
-    "tm-grammars": "^1.34.4",
+    "tm-grammars": "^1.34.5",
     "tm-themes": "^1.12.13",
     "tsdown": "^0.23.13",
     "typescript": "^7.1.2",
